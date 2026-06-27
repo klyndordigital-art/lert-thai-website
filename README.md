@@ -1,5 +1,3 @@
-# Lert Thai Website Concept
+# Lert Thai Street Food Website
 
-A one-page demo site for Lert Thai Street Food built with real uploaded photos.
-
-Upload all files to the root of the GitHub repository and enable GitHub Pages from the main branch / root.
+Client-ready concept website for Lert Thai Street Food in Orlando, FL.
