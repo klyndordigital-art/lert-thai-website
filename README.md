@@ -1,17 +1,5 @@
-# Lert Thai Website
+# Lert Thai Website Concept
 
-Clean one-folder GitHub Pages setup.
+A one-page demo site for Lert Thai Street Food built with real uploaded photos.
 
-Upload these files directly into the GitHub repository root:
-- index.html
-- styles.css
-- script.js
-- all .svg image files
-
-Then enable GitHub Pages from main branch / root.
-
-Before pitching, replace:
-- Phone number
-- Address
-- Google Maps link
-- Placeholder SVG images with real restaurant photos if desired
+Upload all files to the root of the GitHub repository and enable GitHub Pages from the main branch / root.
